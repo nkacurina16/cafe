@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная | Меню "Кафе" от Вкусно - и точка</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; background: #f9f9f9; }
+        header, nav, main, footer { max-width: 960px; margin: 0 auto; }
+        
+        header { background: #1a4731; color: #fff; text-align: center; border-radius: 8px 8px 0 0; padding: 30px 20px 20px 20px; }
+        .header-title { margin: 0 0 5px 0; font-size: 2.2em; letter-spacing: 1px; color: #fff; }
+        .header-subtitle { margin: 0; font-size: 1.1em; opacity: 0.9; font-weight: normal; }
+        
+        nav { background: #e67e22; padding: 12px 10px; text-align: center; border-radius: 0 0 8px 8px; margin-bottom: 20px;}
+        nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 1.05em; display: inline-block; }
+        nav a:hover { text-decoration: underline; }
+        
+        main { background: #fff; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 20px 20px 40px 20px; }
+        h1, h2 { color: #1a4731; }
+        
+        .toc-container { margin-bottom: 30px; }
+        .toc-box { display: flex; border: 2px solid #e67e22; border-radius: 8px; overflow: hidden; background: #fff; }
+        .toc-box a { flex: 1; text-align: center; padding: 15px 10px; text-decoration: none; color: #1a4731; font-weight: bold; font-size: 1.1em; border-right: 1px solid #f6d1b3; transition: background 0.3s, color 0.3s; }
+        .toc-box a:last-child { border-right: none; }
+        .toc-box a:hover { background: #fdf2e9; color: #e67e22; }
+
+        @media (max-width: 600px) {
+            .toc-box { flex-direction: column; }
+            .toc-box a { border-right: none; border-bottom: 1px solid #f6d1b3; }
+            .toc-box a:last-child { border-bottom: none; }
+            nav a { display: block; margin: 5px 0; }
+        }
+
+        .content-section { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin-bottom: 40px; border-bottom: 1px solid #eee; padding-bottom: 20px;}
+        .content-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0;}
+        .content-section .text { flex: 1 1 400px; }
+        
+        .image-gallery { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+        .image-item { display: flex; flex-direction: column; align-items: center; width: 160px; }
+        .image-item img { width: 100%; height: 140px; object-fit: contain; border-radius: 8px; background: #fff; margin-bottom: 10px; transition: transform 0.2s; }
+        .image-item img:hover { transform: scale(1.05); }
+        
+        .product-name {
+            font-size: 0.85em; font-weight: bold; color: #1a4731; text-align: center; line-height: 1.3; margin: 0;
+            height: 2.6em; display: flex; align-items: center; justify-content: center;
+        }
+        
+        .content-section figure { margin: 0; flex: 1 1 450px; text-align: center; }
+        .content-section figcaption { font-size: 0.9em; color: #777; margin-top: 15px; font-style: italic; }
+        
+        footer { text-align: center; color: #888; padding: 15px 20px; font-size: 0.85em; border-top: 1px solid #e0e0e0; margin-top: 10px; margin-bottom: 20px; }
+        .highlight { background: #fdf2e9; padding: 15px 20px; border-left: 4px solid #e67e22; border-radius: 0 4px 4px 0; }
+        
+        .format-note { font-size: 0.9em; color: #555; background: #f4f9f4; padding: 15px 20px; border-radius: 8px; border: 1px dashed #1a4731; margin-top: 20px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="header-title">Путеводитель по меню</h1>
+        <p class="header-subtitle">Десерты, свежая выпечка и кофе на растительном молоке</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="materials.html">Меню</a>
+        <a href="about.html">О проекте</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Добро пожаловать в мир вкуса!</h2>
+            <p>Раздел <strong>"Кафе"</strong> — это одно из самых популярных направлений в меню сети ресторанов быстрого питания <em>"Вкусно — и точка"</em>. Здесь вы найдете знаменитые десерты, сытные закуски и бодрящие напитки.</p>
+            
+            <div class="highlight">
+                <p><strong>Наша аудитория:</strong> Наши десерты, закуски и кофейные напитки могут прийтись по вкусу практически каждому человеку. Вы обязательно найдёте своего фаворита среди широкого ассортимента!</p>
+            </div>
+
+            <div class="toc-container">
+                <h2>Оглавление</h2>
+                <div class="toc-box">
+                    <a href="#desserts">Десерты</a>
+                    <a href="#snacks">Закуски</a>
+                    <a href="#drinks">Напитки</a>
+                </div>
+            </div>
+
+            <section id="desserts">
+                <h2>Десерты</h2>
+                <div class="content-section">
+                    <figure>
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/59d/yfxboaytjhej8juzkyycf6v603lv2jhu/large.png" alt="Малиновая тарталетка" width="150" height="140">
+                                <p class="product-name">Малиновая тарталетка</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/7a5/1ew39hexn932xwyrhzx3650havu00eu9/large.png" alt="Макарони" width="150" height="140" loading="lazy">
+                                <p class="product-name">Макарони</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/03e/eytrwk66xf4cqghrgjmdnve8pexqd62m/large.png" alt="Шоколадный торт" width="150" height="140" loading="lazy">
+                                <p class="product-name">Шоколадный торт</p>
+                            </div>
+                        </div>
+                        <figcaption>Вся выпечка производится прямо в ресторане</figcaption>
+                    </figure>
+                    <div class="text">
+                        <p>Среди основных наших десертов можно отметить шоколадный торт, малиновую тарталетку, шоколадный торт с вишней, малиновый мусс, макарони, клубничный чизкейк и улитку с карамелью.</p>
+                        <p>Каждый из наших десертов уникален, и подобного вы нигде не встретите. Всю выпечку мы выпекаем сами!</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="snacks">
+                <h2>Закуски</h2>
+                <div class="content-section">
+                    <div class="text">
+                        <p>Среди основных наших закусок можно выделить нежнейшую чиабатту с ветчиной и сыром, с тунцом, а также круассан классический и круассан с ветчиной и сыром.</p>
+                        <p>Всё это мы выпекаем прямо в ресторане, чтобы предоставить гостю <em>наивежайший продукт</em> на сливочном масле.</p>
+                    </div>
+                    <figure>
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/277/67l2x7lb8xpjgvg2rth9fg9n8pta3ooo/large.png" alt="Круассан классический" width="150" height="140">
+                                <p class="product-name">Круассан классический</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/621/riz05rnsqwcvmmc0yht8i7d2n7bc01gv/large.png" alt="Чиабатта с тунцом" width="150" height="140" loading="lazy">
+                                <p class="product-name">Чиабатта с тунцом</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/9cc/a5e0qzi9ukba1yiau7ht60cjyd4w64gn/large.png" alt="Круассан с ветчиной" width="150" height="140" loading="lazy">
+                                <p class="product-name">Круассан с ветчиной</p>
+                            </div>
+                        </div>
+                        <figcaption>Свежая выпечка прямо из печи</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section id="drinks">
+                <h2>Кофейные напитки</h2>
+                <div class="content-section">
+                    <figure>
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/8c6/9y1ced5wixp28ayx1qx09373dhj4w1bn/large.png" alt="Миндальный Флэт Уайт" width="150" height="140">
+                                <p class="product-name">Миндальный Флэт Уайт</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/93b/2yeil9ftuyx1mc4ltp26hrbswpxicv0n/large.png" alt="Горячий шоколад" width="150" height="140" loading="lazy">
+                                <p class="product-name">Горячий шоколад</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="https://vkusnoitochka.ru/resize/302x298/upload/iblock/64e/3gk9zqwjaqejrg1vfujhh9kupajm41al/large.png" alt="Кокосовый Латте" width="150" height="140" loading="lazy">
+                                <p class="product-name">Кокосовый Латте</p>
+                            </div>
+                        </div>
+                        <figcaption>Напитки на основе кокосового и миндального молока</figcaption>
+                    </figure>
+                    <div class="text">
+                        <p>Кофе мы делаем только из качественного молока, сливок и зёрен. Среди основных напитков можно выделить латте, капучино, флэт уайт на основе кокосового или миндального молока, бамбл кофе, вишнёвый бамбл, горячий шоколад и раф.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="format-note">
+                <p><strong>О форматах изображений:</strong> Для карточек товаров мы используем формат <strong>PNG</strong>, так как он поддерживает прозрачный фон, что позволяет продуктам красиво смотреться на любом фоне. Для фоновых изображений и фотографий лучше подходит формат <strong>JPEG</strong> благодаря хорошему сжатию.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026. Учебный проект студента Колегова Владислава.</p>
+    </footer>
+</body>
+</html>

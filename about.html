@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об авторе | Проект</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; background: #f9f9f9; }
+        header, nav, main, footer { max-width: 960px; margin: 0 auto; }
+        
+        header { background: #1a4731; color: #fff; text-align: center; border-radius: 8px 8px 0 0; padding: 30px 20px 20px 20px; }
+        .header-title { margin: 0 0 5px 0; font-size: 2.2em; letter-spacing: 1px; color: #fff; }
+        .header-subtitle { margin: 0; font-size: 1.1em; opacity: 0.9; font-weight: normal; }
+        
+        nav { background: #e67e22; padding: 12px 10px; text-align: center; border-radius: 0 0 8px 8px; margin-bottom: 20px;}
+        nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 1.05em; display: inline-block; }
+        nav a:hover { text-decoration: underline; }
+        
+        main { background: #fff; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 20px 20px 40px 20px; }
+        h2, h3 { color: #1a4731; }
+
+        @media (max-width: 600px) {
+            nav a { display: block; margin: 5px 0; }
+        }
+
+        .author-profile { margin-bottom: 40px; }
+        .author-info h3 { margin-top: 0; font-size: 1.8em; color: #1a4731; }
+        .author-info p { margin-bottom: 15px; font-size: 1.05em; }
+        
+        .author-quote {
+            font-style: italic; font-weight: bold; color: #444;
+            border-left: 4px solid #e67e22; padding: 15px; margin: 25px 0;
+            background: #fdf2e9; border-radius: 0 4px 4px 0;
+        }
+
+        .vcard { background: #f4f9f4; padding: 20px; border-radius: 8px; border-left: 5px solid #1a4731; margin-bottom: 30px; }
+        .vcard h2 { margin-top: 0; }
+        .vcard p { margin: 5px 0; }
+
+        .hrecipe { background: #fdf2e9; padding: 20px; border-radius: 8px; border-left: 5px solid #e67e22; margin-bottom: 30px; }
+        .hrecipe h3 { color: #e67e22; margin-top: 0;}
+        .hrecipe ul, .hrecipe ol { margin-bottom: 10px; }
+        .hrecipe li { margin-bottom: 5px; }
+
+        .sources-grid { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px; }
+        .sources-grid a {
+            flex: 1 1 250px; display: block; background: #fff; border: 1px solid #e0e0e0;
+            padding: 15px; border-radius: 8px; text-decoration: none; color: #1a4731;
+            font-weight: bold; text-align: center; transition: all 0.3s ease;
+        }
+        .sources-grid a:hover {
+            background: #1a4731; color: #fff; border-color: #1a4731;
+            transform: translateY(-2px); box-shadow: 0 4px 8px rgba(26, 71, 49, 0.2);
+        }
+
+        /* Стиль для Aside */
+        aside { background: #f8f9fa; border: 1px dashed #ccc; padding: 20px; border-radius: 8px; margin-top: 30px; font-size: 0.95em; color: #555; }
+        aside h3 { margin-top: 0; color: #1a4731; }
+
+        footer { text-align: center; color: #888; padding: 15px 20px; font-size: 0.85em; border-top: 1px solid #e0e0e0; margin-top: 10px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="header-title">Об авторе и контакты</h1>
+        <p class="header-subtitle">Информация о создателе проекта</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="materials.html">Меню</a>
+        <a href="about.html">О проекте</a>
+    </nav>
+
+    <main>
+        <article>
+            <section class="author-profile">
+                <div class="author-info">
+                    <h3>Привет, меня зовут Владислав!</h3>
+                    <p>Я студент 2 курса и по совместительству сотрудник сети ресторанов <strong>«Вкусно — и точка»</strong>. Этот сайт создан в рамках учебного задания по дисциплине «WEB технологии».</p>
+                    <p>В своей работе я ежедневно сталкиваюсь с нашим меню, поэтому для сайта выбрал именно серию «Кафе». Я хочу показать, что даже в ресторанах быстрого обслуживания можно найти по-настоящему качественный кофе, нежные десерты и свежую выпечку, приготовленную с любовью.</p>
+                    
+                    <div class="author-quote">
+                        «Мое главное правило в работе: всегда подавать гостям только свежие продукты и идеальный кофе!»
+                    </div>
+                </div>
+            </section>
+
+            <div class="vcard" itemscope itemtype="http://schema.org/Person">
+                <h2>Контактная информация</h2>
+                <p><strong>Имя:</strong> <span class="fn" itemprop="name">Колегов Владислав</span></p>
+                <p><strong>Должность:</strong> <span itemprop="jobTitle">Сотрудник ресторана</span></p>
+                <p><strong>Группа:</strong> <span class="org" itemprop="affiliation">25НФ-109</span></p>
+                <p><strong>Email:</strong> <a href="mailto:student@example.com" class="email" itemprop="email">student@example.com</a></p>
+            </div>
+
+            <div class="hrecipe">
+                <h3 class="fn">Рецепт идеального кокосового латте</h3>
+                <p class="summary">Нежный напиток, который мы готовим для наших гостей.</p>
+                <p><strong>Ингредиенты:</strong></p>
+                <ul class="ingredient">
+                    <li><span class="amount">200 мл</span> <span class="name">кокосового молока</span></li>
+                    <li><span class="amount">30 мл</span> <span class="name">эспрессо</span></li>
+                    <li><span class="amount">10 г</span> <span class="name">ванильного сиропа</span></li>
+                </ul>
+                <p><strong>Приготовление:</strong></p>
+                <ol class="instructions">
+                    <li>Взбейте кокосовое молоко до образования пышной пенки.</li>
+                    <li>Добавьте ванильный сироп в чашку.</li>
+                    <li>Влейте эспрессо.</li>
+                    <li>Аккуратно добавьте взбитое кокосовое молоко.</li>
+                </ol>
+                <p class="yield">Выход: 1 порция</p>
+            </div>
+
+            <section>
+                <h2>Источники и полезные ссылки</h2>
+                <p>Информация для этого проекта была взята из официальных источников бренда:</p>
+                <div class="sources-grid">
+                    <a href="https://vkusnoitochka.ru/" target="_blank">Официальный сайт<br>Вкусно - и точка</a>
+                    <a href="https://vk.com/vkusno_itochka" target="_blank">Сообщество<br>ВКонтакте</a>
+                    <a href="https://t.me/vit_russia" target="_blank">Telegram-канал<br>бренда</a>
+                </div>
+            </section>
+
+            <aside>
+                <h3>Примечание к проекту</h3>
+                <p>Данный сайт является исключительно учебным проектом. Все торговые марки, логотипы и названия продуктов принадлежат их правообладателям (ООО «Вкусно — и точка»).</p>
+            </aside>
+
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026. Учебный проект студента Колегова Владислава.</p>
+    </footer>
+</body>
+</html>
